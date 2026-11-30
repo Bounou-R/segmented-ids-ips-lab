@@ -1,0 +1,31 @@
+# Images de machines virtuelles et disques virtuels
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.ova
+*.ovf
+*.qcow2
+*.iso
+*.vbox
+*.vbox-prev
+
+# Captures réseau volumineuses et logs bruts
+*.pcap
+*.pcapng
+*.log
+eve.json
+
+# Environnements Python et fichiers temporaires
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+
+# Clés privées et identifiants sensibles
+*.pem
+*.key
+id_rsa*
+.env

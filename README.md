@@ -16,8 +16,11 @@ trafic en mode IDS ou IPS. Les configurations, règles, scénarios de test et
 documents du projet sont classés dans les répertoires dédiés ci-dessous.
 
 ## Membres
-
-À renseigner par l'équipe.
+- Deschamps Vincent
+- Vidard Gwenaël
+- Bhati Lokendra Singh
+- Didier Jules
+- Bounou Reyane
 
 ## Jalons
 

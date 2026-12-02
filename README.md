@@ -3,6 +3,15 @@
 Projet de mise en place d'un laboratoire réseau segmenté avec détection et
 prévention d'intrusion (IDS/IPS).
 
+## Suivi de projet et gestion des tâches
+
+L'avancement des 23 tâches, la répartition entre les membres de l'équipe, les estimations horaires et les 6 jalons de livraison sont suivis de manière centralisée et dynamique via **GitHub Projects** :
+
+* **Accès direct au tableau :** [Suivi dynamique GitHub Projects](https://github.com/users/vincentdchps/projects/<NUMERO>)
+* **Depuis le dépôt principal :** onglet **Projects** du dépôt de référence (`vincentdchps`)
+
+> **Note pour l'équipe (contribution depuis un fork) :** Les tableaux *GitHub Projects* ne sont pas dupliqués lors d'un fork. Chaque membre de l'équipe dispose d'un accès en écriture sur le tableau partagé : utilisez le lien direct ci-dessus (ou l'onglet *Projects* du dépôt principal) pour mettre à jour le statut de vos tâches et vos heures estimées, et liez vos Pull Requests aux Issues correspondantes avec `Closes #<numéro>`.
+
 ## Architecture
 
 Le laboratoire organise les équipements autour de trois zones réseau :

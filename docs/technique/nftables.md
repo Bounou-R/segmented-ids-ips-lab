@@ -25,9 +25,3 @@ Au sein du projet, nft permettra de :
 | **OUTPUT** | Paquets générés par la machine locale |
 | **FORWARD** | Paquets transférés vers une autre machine |
 
-
-INPUT: Chaine qui examine les paquets entrants destinés à un service du routeur
-
-OUTPUT : Chaîne qui examine les paquets générés par les processus du routeur
-
-FORWARD: Chaîne qui examine les paquets qui traversent le routeur pour rejoindre une autre machine

@@ -40,6 +40,7 @@ documents du projet sont classés dans les répertoires dédiés ci-dessous.
 - `docs/planning/` : répartition des tâches, estimations et planning ;
 - `docs/architecture/` : plan d'adressage, matrice de flux et schémas réseau ;
 - `docs/recettes/` : fiches de recette et tests de validation ;
+- `docs/technique/` : fiches techniques détaillant l'architecture logicielle, les choix d'infrastructure et les mécanismes de sécurité de l'environnement ;
 - `docs/rapport/` : documentation technique et rapport final ;
 - `infra/router/` : configurations nftables et dnsmasq ;
 - `infra/server-dmz/` : serveur web, application vulnérable et durcissement SSH ;
